@@ -1,0 +1,5 @@
+{
+  "name": "The Prompt Cellar",
+  "description": "A sophisticated, accessible JSON editor for managing wine product data and generating AI visual prompts using Gemini and Imagen.",
+  "requestFramePermissions": []
+}
